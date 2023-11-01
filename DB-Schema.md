@@ -1,1 +1,1 @@
-![Screenshot 2023-11-01 at 12 48 35 PM](https://github.com/leviviane/Photoca/assets/130617061/6025e1bb-c9ae-4ee0-afed-06d4e2d3df98)
+![Screenshot 2023-11-01 at 1 25 25 PM](https://github.com/leviviane/Photoca/assets/130617061/0c0089c5-0d19-47de-b47f-aaa7d1fa5b60)
