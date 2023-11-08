@@ -1,6 +1,6 @@
 # Future Feature Implementations
 ## Buying
-* Logged in users can add photocards to their card
+* Logged in users can add photocards to their cart
 * Logged in users should be able to check out
 
 ## Favorite
